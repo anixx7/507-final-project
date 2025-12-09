@@ -1,0 +1,14 @@
+{
+  "project_title": "Sentiment vs Emotion Classification Comparison",
+  "sentiment_accuracy": 0.6600,
+  "emotion_accuracy": 0.7900,
+  "performance_difference": -0.1300,
+  "key_finding": "Emotion classification (4 classes) is easier than sentiment analysis (3 classes)",
+  "training_time_minutes": 18.0,
+  "dataset_sizes": {
+    "sentiment_train": 2000,
+    "emotion_train": 2000,
+    "sentiment_test": 500,
+    "emotion_test": 500
+  }
+}
